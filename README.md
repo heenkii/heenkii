@@ -2,8 +2,6 @@
 
 **DevOps engineer**
 
-I work with Linux infrastructure, containers and monitoring. I use Ansible to automate server setup and service configuration.
-
 [Get in touch by email ↗](mailto:n.vdovin.work@gmail.com)
 
 ## DevOps stack
